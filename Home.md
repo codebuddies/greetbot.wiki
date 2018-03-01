@@ -7,3 +7,5 @@ Thank you for working with us on this project. As an open source community, none
 By contributing to this project, you are agreeing to our [Code of Conduct](https://github.com/codebuddies/greetbot/tree/chore/update-readme-docs#code-of-conduct).
 
 **TL;DR:** Be nice, we are all here to learn together.
+
+[Let's Get Started](https://github.com/codebuddies/greetbot/wiki/01-Getting-Started)
