@@ -20,4 +20,4 @@ Clone this repository
 - You have signed up and have access to our [Glitch workspace](https://glitch.com/edit/#!/clean-family?path=:1:0)
 - You have cloned the repository and are itching to code
 
-Feel free to proceed to the (Developing Guide)[Developing.md].
+Feel free to proceed to the [Developing Guide](https://github.com/codebuddies/greetbot/wiki/Developing).
