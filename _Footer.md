@@ -1,1 +1,1 @@
-See a typo or could use more clarification? File an [issue](https://github.com/codebuddies/greetbot/issues/new).
+See a typo or could use more clarification? File an [issue](https://github.com/codebuddies/greetbot/issues).
