@@ -6,14 +6,14 @@ Create a new branch off of the `development` branch. The `development` branch is
 
 ### Note on branch naming
 Please use a short description in relation to what you're working on.
-```
-𐄂 no - too vague
+```scss
+// 𐄂 no - too vague
 issue-3
 
-𐄂 no - too long
+// 𐄂 no - too long
 welcome-message-interactivity-to-make-it-more-like-a-tour
 
-✓ yes - just right
+// ✓ yes - just right
 add-welcome-message-interactivity
 ```
 
