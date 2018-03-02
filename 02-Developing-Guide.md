@@ -28,11 +28,12 @@ Assumptions:
 From your local machine, `git push` your branch to the Greetbot repository.
 
 <!-- TODO: Insert glitch screenshots -->
-
 In the Glitch workspace, open the workspace terminal console by:
 + clicking on `clean-family` on the top left corner of the nav bar
 + click on `Advanced Options` at the bottom of the drop down menu
 + click on `Open Console` towards the top of the menu (right below `< Advanced Options`)
+
+![screenshot of Glitch 'advanced options'](https://i.imgur.com/WiqZjWi.jpg)
 
 Your browser will open a new tab and it should be the terminal console of our workspace.
 
@@ -44,6 +45,10 @@ git fetch && git checkout <your-branch-name>
 ```
 
 2. Your code is now accessible on the staging Slack channel and you may now test your code.
+
+Note: You can type `git up` to pull in all the latest from the Github branches into Glitch.
+But BE WARNED: if you switch a branch on Glitch, or overwrite it, it updates everything LIVE. 
+We need to warn each other when that happens, in the #cb-code channel.
 
 **Important:**
 When working in Glitch, please let us know in either `#cb-code` or in the Violin Covers slack channel. As the staging workspace is open to all contributors, it's difficult to work in it asynchronously. As such, contributors cannot work on separate issues at the same time without overriding or confusing each others' state of code.
