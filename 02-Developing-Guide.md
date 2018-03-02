@@ -52,3 +52,5 @@ Please remember to switch back the branch to `development` when finished so that
 
 We understand that this is not the most ideal way of collaboration and we are currently looking at other methods that can help. In the meantime, feel free to check out an alternative solution with [ngrok](https://ngrok.com/) and launching your own Slack channel.
 <!-- TODO: Link documentation to altenrative setup -->
+
+[Proceed to Submitting a Pull Request](https://github.com/codebuddies/greetbot/wiki/03-Submit-a-PR)
