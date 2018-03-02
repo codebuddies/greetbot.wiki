@@ -37,6 +37,8 @@ In the Glitch workspace, open the workspace terminal console by:
 
 Your browser will open a new tab and it should be the terminal console of our workspace.
 
+![screenshot of Glitch terminal](https://i.imgur.com/Us4lLJf.jpg)
+
 Next steps:
 
 1. Get your branch in Glitch for the first time.
