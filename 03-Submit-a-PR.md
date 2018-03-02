@@ -6,13 +6,11 @@ When submitting a PR to the repository, describe the main goal of the PR as the 
 Reference the issue number if available.
 
 For example:
-```
-Add interactivity to welcome message
-
-This PR adds an interactivity UI to the welcome message to give our on-boarding experience more of a tourist-guide feel. Move messages to their own file and reference in the functions accordingly as a response when `/welcome` is requested.
-
-Addresses Issue #3.
-```
+> Add interactivity to welcome message
+>
+>This PR adds an interactivity UI to the welcome message to give our on-boarding experience more of a tourist-guide feel. Move messages to their own file and reference in the functions accordingly as a response when `/welcome` is requested.
+>
+>Addresses Issue #3.
 
 + Assign yourself as the `Assignee`
 + Set the appropriate label. For example, `Ready for review` if finished, `Work in progress` if still in progress, `Question` for feedback, etc.
