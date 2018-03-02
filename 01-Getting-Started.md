@@ -1,9 +1,9 @@
 Assumptions of what you should know or have in your computer:
-+ You are a member of the Codebuddies Slack community. If not, get your invite [here](https://codebuddiesmeet.herokuapp.com/).
++ You are a member of the CodeBuddies Slack community. If not, get your invite [here](https://codebuddiesmeet.herokuapp.com/).
 + You should know the basics of how to use Git.
 
 ## First things first
-Get on-boarded. Join the `#cb-code` and `#cb-welcome-experience` Slack channels and ask to be invited to our test Slack channel, Codebuddies Github organization, and [Glitch](https://glitch.com/edit/#!/clean-family?path=:1:0). More on this later.
+Get on-boarded. Join the `#cb-code` and `#cb-welcome-experience` Slack channels on codebuddies.slack.com and ask to be invited to our test Slack channel, Codebuddies Github organization, and [Glitch](https://glitch.com/edit/#!/clean-family?path=:1:0). More on this later.
 
 ## Set up
 Clone this repository
