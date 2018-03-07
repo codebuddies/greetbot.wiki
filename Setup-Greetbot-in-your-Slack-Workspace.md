@@ -39,7 +39,7 @@ From here, when we refer to your localtunnel URL, we mean the URL generated from
 
   **Short Description:** `Show the welcome text!`
 
-  **Make sure to check off the option for `Escape channels, users, and links sent to your app` located under `Usage Hints`**
+  **Important:** Make sure to check off the option for `Escape channels, users, and links sent to your app` located under `Usage Hints`
 
 Click on `Save`.
 
