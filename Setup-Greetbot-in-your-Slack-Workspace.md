@@ -31,7 +31,7 @@ From here, when we refer to your localtunnel URL, we mean the URL generated from
 
 1. On the left hand menu, navigate down to **Interactive Components**. Fill in the `Request URL` with `yourlocaltunnelURL/interactive-message`. For example: (`https://angelocordon.localtunnel.me/interactive-message`).
 
-2. From the left hand menu again, navigate down to **Slash Commnands** and click on `Create New Command`. Fill in the information as follows:
+2. From the left hand menu again, navigate down to **Slash Commands** and click on `Create New Command`. Fill in the information as follows:
 
   **Command:** `/welcome`
 
