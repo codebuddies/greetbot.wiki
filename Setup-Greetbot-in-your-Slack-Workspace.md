@@ -39,6 +39,8 @@ From here, when we refer to your localtunnel URL, we mean the URL generated from
 
   **Short Description:** `Show the welcome text!`
 
+  **Make sure to check off the option for `Escape channels, users, and links sent to your app` located under `Usage Hints`**
+
 Click on `Save`.
 
 3. Move on to **Event Subscriptions**. Fill in the `Request URL` with `yourlocaltunnelURL/events`. This will send a post request to this URL. If you don't pass the verification, make sure that your server is running (run `npm start:dev` in your console) or make sure that your tokens are listed correctly. See this [step](https://github.com/codebuddies/greetbot/wiki/_new#grab-your-tokens-for-your-env-file) again for reference.
