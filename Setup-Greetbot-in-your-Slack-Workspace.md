@@ -20,6 +20,8 @@ Visit Slack's API [App Page](https://api.slack.com/apps) and click on **Create N
 2. Fill in the App Name (as greetbot) and select your workspace for **Development Slack Workspace**. You may have to click on **sign in** if you don't see your workspace available.
 
 ### Grab your tokens for your `.env` file. 
+In order to get all the right tokens, you must create a **Bot User** first. On the left hand side, navigate to **Bot Users**. Set `Display Name` as `greetbot` and `Default Username` as `greetbot`. Click on `Save`.
+
 1. Under the **Basic Information** page, scroll below to the **App Credentials** section and grab your `Verification Token`. Copy this in your `.env` file as `SLACK_VERIFICATION_TOKEN`. 
 
 2. On the left hand menu, navigate down to **OAuth and Permissions** and grab the `Bot User OAuth Access Token`. This starts with `xoxb`. Use this as your `SLACK_TOKEN`.
@@ -42,8 +44,6 @@ Click on `Save`.
 3. Move on to **Event Subscriptions**. Fill in the `Request URL` with `yourlocaltunnelURL/events`. This will send a post request to this URL. If you don't pass the verification, make sure that your server is running (run `npm start:dev` in your console) or make sure that your tokens are listed correctly. See this [step](https://github.com/codebuddies/greetbot/wiki/_new#grab-your-tokens-for-your-env-file) again for reference.
 
 Subscribe to both **Workspace Events** and **Bot User Events** with `team_join`.
-
-4. Set up our **Bot User**. Set `Display Name` as `greetbot` and `Default Username` as `greetbot`. Click on `Save`.
 
 ### Put greetbot in the right place
 Lastly, install greetbot in your sandbox work place. Navigate back up to **Basic Information** and click on **Install your app to your workplace**. 
