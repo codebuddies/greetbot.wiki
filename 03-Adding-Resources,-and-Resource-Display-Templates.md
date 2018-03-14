@@ -23,7 +23,7 @@ Inside the location folder, you will find `genericAttachment.yml`: this is a tem
 The display templates are located in `/src/app/routes/data/slash/resources/messageBodies/`. Within this folder, you will find the language folder, and three yml files: one for each level, named `{language}b.yml`, `{language}m.yml`, and `{language}a.yml` for beginner, intermediate, and advanced.
 
 ## Display Template Template
-Inside the location folder, you will find `genericTemplate.yml`: this is a template file, for generating a display template. Copy this to your language folder, and name it with the correct level letter suffix.
+Inside the location folder, you will find `genericBody.yml`: this is a template file, for generating a display template. Copy this to your language folder, and name it with the correct level letter suffix.
 
 ### Filling in the fields
 * `name`: For book-keeping reasons only. Can match the file name.
