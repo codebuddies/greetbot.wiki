@@ -1,7 +1,7 @@
 # Resources
 
 ## Resource Location
-Resources are located in `/src/app/routes/data/slash/resources/messageAttachments/`. Within this folder, you will find the language folder, with 3 sub-folders for the level of the resource: beginner, intermediate, and advanced. If your language and/or level does not exist yet, feel free to create it!
+Resources are located in `/src/app/routes/data/slash/resources/messageAttachments/`. Within this folder, you will find the language folder, with 3 sub-folders for the level of the resource: beginner, intermediate, and advanced. If your language and/or level does not exist yet, feel free to create it!
 
 ## Resource Template
 Inside the location folder, you will find `genericAttachment.yml`: this is a template file, for adding resources. Copy this into your language/level/ folder, and give it a name: something that matches the resource, so others can tell at a glance what it is and we can avoid duplicates. Only requirement - no spaces please.
