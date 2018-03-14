@@ -37,3 +37,6 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `help-link`: A link to the languages official documentation.
 * `more-questions`: A link to the codebuddies language channel
 * `maintainer`: Who maintains this list. All help welcome! 
+
+# Editing the Filter
+If you have added a new language, chances are, you will need to add another `case` for the filter to pick this language up. This is located in `/src/app/util/sortArguments.js`.
