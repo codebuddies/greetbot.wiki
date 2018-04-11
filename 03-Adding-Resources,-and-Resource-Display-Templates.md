@@ -39,12 +39,13 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
    > <https://docs.python.org/3/|Python 3.6.4 Documentation>
 
 
-* `more-questions`: A link to the codebuddies language channel
+* `more-questions`: A link to the codebuddies language channel.  Currently, we'r using this verbiage:
+   >  ...further `:question:``:question:` _you can always ask in <https://codebuddies.slack.com/archives/[language channel]|#[language channel name]>_.  :slightly_smiling_face:
 * `maintainer`: Who maintains this list. All help welcome! 
 
 
-help_link:  ":star: :star: `If you get stuck` :white_check_mark: out the docs, they're _sprisingly good:_ <https://docs.python.org/3/|Python 3.6.4 Documentation>.  *Also:*   <http://pythontutor.com|Python Tutor>. _You'll wonder how you survived without it._"
-more-questions: "...further :question::question: _you can always ask in <https://codebuddies.slack.com/archives/C04CA208R|#python>_.  :slightly_smiling_face:"
+
+more-questions: "...further :question::question: _you can always ask in "
 
 ### A Completed Example to Give you An Idea
 
