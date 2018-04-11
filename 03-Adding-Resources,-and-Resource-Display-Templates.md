@@ -35,7 +35,7 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `language-desc`: A short description of what this is providing. Currently has a form of `Here's some {language} resources to [get you started|help you level up|help you attain mastery]!\n:windy:`, but feel free to adapt this.
 * `language-blurb`: Bit more information about the language, aimed at the level of the template. Supports Slack-Markdown.
 * `help-link`: A link to the languages official documentation.  Currently, we're using this verbiage:  
-   > `:star:` `:star:` `If you get stuck` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
+   > `:star:` `:star:` ``If you get stuck`` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
    > <[URL to docs]**|**[Title of Documentation]>
 
 
