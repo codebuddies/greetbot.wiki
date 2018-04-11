@@ -34,9 +34,11 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `language-icon`: The language icon, e.g. `:javascript:`. If this doesn't exist, or you're not sure what it's called, give us a shout.
 * `language-desc`: A short description of what this is providing. Currently has a form of `Here's some {language} resources to [get you started|help you level up|help you attain mastery]!\n:windy:`, but feel free to adapt this.
 * `language-blurb`: Bit more information about the language, aimed at the level of the template. Supports Slack-Markdown.
-* `help-link`: A link to the languages official documentation.  
-   Currently, we're using this verbiage:  
-   > :star: :star: `If you get stuck` :white_check_mark: out the docs, they're _suprisingly good:_ <https://docs.python.org/3/|Python 3.6.4 Documentation>
+* `help-link`: A link to the languages official documentation.  Currently, we're using this verbiage:  
+   > `:star:` `:star:` `If you get stuck` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
+   > <https://docs.python.org/3/|Python 3.6.4 Documentation>
+
+
 * `more-questions`: A link to the codebuddies language channel
 * `maintainer`: Who maintains this list. All help welcome! 
 
