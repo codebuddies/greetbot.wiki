@@ -33,7 +33,7 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `level-icon`: The level icon: `:btrain:`, `:mtrain:`, or  `:atrain:`, respectively.
 * `language-icon`: The language icon, e.g. `:javascript:`. If this doesn't exist, or you're not sure what it's called, give us a shout.
 * `language-desc`: A short description of what this is providing. Currently has a form of `Here's some {language} resources to [get you started|help you level up|help you attain mastery]!\n:windy:`, but feel free to adapt this.
-* `language-blurb`: Bit more information about the language, aimed at the level of the template. Supports Slack-Markdown.
+* `language-blurb`: Bit more information about the language, aimed at the level of the template. Supports [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The Slack-Markdown page also provides a way to preview the markdown, in case you'd like to experiment.
 * `help-link`: A link to the languages official documentation.  Currently, we're using this verbiage:  
    > `:star:` `:star:` ``If you get stuck`` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
    > <[URL to docs]**|**[Title of Documentation]>
