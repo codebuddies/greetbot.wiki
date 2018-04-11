@@ -36,16 +36,13 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `language-blurb`: Bit more information about the language, aimed at the level of the template. Supports Slack-Markdown.
 * `help-link`: A link to the languages official documentation.  Currently, we're using this verbiage:  
    > `:star:` `:star:` `If you get stuck` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
-   > <https://docs.python.org/3/|Python 3.6.4 Documentation>
+   > <[URL to docs]|[Title of Documentation]>
 
 
 * `more-questions`: A link to the codebuddies language channel.  Currently, we'r using this verbiage:
-   >  ...further `:question:``:question:` _you can always ask in <https://codebuddies.slack.com/archives/[language channel]|#[language channel name]>_.  :slightly_smiling_face:
-* `maintainer`: Who maintains this list. All help welcome! 
+   >  ...further `:question:``:question:` _you can always ask in <[path to language channel]|#[language channel name]>_.  :slightly_smiling_face:
+* `maintainer`: `@name` of Who maintains this list. _All help welcome!_ 
 
-
-
-more-questions: "...further :question::question: _you can always ask in "
 
 ### A Completed Example to Give you An Idea
 
