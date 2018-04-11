@@ -4,7 +4,8 @@
 Resources are located in `/src/app/routes/data/slash/resources/messageAttachments/`. Within this folder, you will find the language folder, with 3 sub-folders for the level of the resource: beginner, intermediate, and advanced. If your language and/or level does not exist yet, feel free to create it!
 
 ## Resource Template
-Inside the location folder, you will find `genericAttachment.yml`: this is a template file, for adding resources. Copy this into your language/level/ folder, and give it a name: something that matches the resource, so others can tell at a glance what it is and we can avoid duplicates. Only requirement - no spaces please.
+Inside the location folder, you will find `genericAttachment.yml`: this is a template file, for adding resources. Copy this into your language/level/ folder, and give it a name: something that matches the resource, so others can tell at a glance what it is and we can avoid duplicates. Only requirement - no spaces please.  Where noted below, the field supports [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The [Slack-Markdown](https://api.slack.com/docs/message-formatting) page also provides a way to preview markdown, in case you'd like to experiment.
+
 
 ### Filling in the fields
 * `resource-number`: this is used for book-keeping, and we're trying to keep a limit of 4 resources per language/level. Don't worry too much about this, since multiple PRs will inevitably cause this to clash, but try to keep this number above the number of current resources. E.g. If there are already 2 resources, set this to 3.
