@@ -23,7 +23,7 @@ Inside the location folder, you will find `genericAttachment.yml`: this is a tem
 The display templates are located in `/src/app/routes/data/slash/resources/messageBodies/`. Within this folder, you will find the language folder, and three yml files: one for each level, named `{language}b.yml`, `{language}m.yml`, and `{language}a.yml` for beginner, intermediate, and advanced.
 
 ## Display Template Template
-Inside the location folder, you will find `genericBody.yml`: this is a template file, for generating a display template. Copy this to your language folder, and name it with the correct level letter suffix.
+Inside the location folder, you will find `genericBody.yml`: this is a template file, for generating a display template. Copy this to your language folder, and name it with the correct level letter suffix.  These fields all support [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The [Slack-Markdown](https://api.slack.com/docs/message-formatting) page also provides a way to preview markdown, in case you'd like to experiment.
 
 ### Filling in the fields
 * `name`: For book-keeping reasons only. Can match the file name.
@@ -33,7 +33,7 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `level-icon`: The level icon: `:btrain:`, `:mtrain:`, or  `:atrain:`, respectively.
 * `language-icon`: The language icon, e.g. `:javascript:`. If this doesn't exist, or you're not sure what it's called, give us a shout.
 * `language-desc`: A short description of what this is providing. Currently has a form of `Here's some {language} resources to [get you started|help you level up|help you attain mastery]!\n:windy:`, but feel free to adapt this.
-* `language-blurb`: Bit more information about the language, aimed at the level of the template. Supports [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The Slack-Markdown page also provides a way to preview the markdown, in case you'd like to experiment.
+* `language-blurb`: Bit more information about the language, aimed at the level of the template.
 * `help-link`: A link to the languages official documentation.  Currently, we're using this verbiage:  
    > `:star:` `:star:` ``If you get stuck`` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
    > <[URL to docs]**|**[Title of Documentation]>
