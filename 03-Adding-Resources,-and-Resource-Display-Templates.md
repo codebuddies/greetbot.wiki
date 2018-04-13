@@ -16,7 +16,7 @@ Where noted below, the field supports [Slack-Markdown](https://api.slack.com/doc
 * `media-cost`: If this is a paid resource, how much it costs. Can be a range, subscription price, etc. If the resource is free, this can be left empty, or set to "$0".
 * `media-cost-desc`: Either "FREE" or "PAID".
 * `media-type`: One of the following: book, tutorial, class, video, website.
-* `media-icon`: Icons for the type: `:books:`, `:school-satchel:`, `:school-satchel:`, `:cinema:`, `:link:` respectively (tutorial and class use the same icon)
+* `media-icon`: Icons for the type: `:books:`(📚), `:school-satchel:`(🎒), `:school-satchel:`(🎒), `:cinema:`(🎦) , `:link:`(🔗) respectively (tutorial and class use the same icon)
 * `media-link`: a Slack-Markdown link, in the following format: <`link`|`Display name`> e.g. `<https://watchandcode.com/|Watch and Code>` will display as [Watch and Code](https://watchandcode.com/)
 * `media-desc`: A description of your resource. Accepts Slack-Markdown formatting, i.e. `*x*` for bold text, `_x_` for italics
 
@@ -38,12 +38,12 @@ Inside the location folder, you will find `genericBody.yml`: this is a template 
 * `language-desc`: A short description of what this is providing. Currently has a form of `Here's some {language} resources to [get you started|help you level up|help you attain mastery]!\n:windy:`, but feel free to adapt this.
 * `language-blurb`: Bit more information about the language, aimed at the level of the template.
 * `help-link`: A link to the languages official documentation.  Currently, we're using this verbiage:  
-   > `:star:` `:star:` ``If you get stuck`` `:white_check_mark:` out the docs, they're _suprisingly good:_ 
+   > `:star:`(⭐️) `:star:`(⭐️)  ``If you get stuck`` `:white_check_mark:`(✅) out the docs, they're _surprisingly good:_ 
    > <[URL to docs]**|**[Title of Documentation]>
 
 
 * `more-questions`: A link to the codebuddies language channel.  Currently, we'r using this verbiage:
-   >  ...further `:question:` `:question:` _you can always ask in <[path to language channel]|#[language channel name]>_.  :slightly_smiling_face:
+   >  ...further `:question:`(❓) `:question:`(❓) _you can always ask in <[path to language channel]|#[language channel name]>_.  `:slightly_smiling_face:` (🙂)
 * `maintainer`: `@name` of Who maintains this list. _All help welcome!_ 
 
 
