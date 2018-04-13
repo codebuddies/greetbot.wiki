@@ -43,7 +43,10 @@ From here, when we refer to your localtunnel URL, we mean the URL generated from
 
 Click on `Save`.
 
-3. Move on to **Event Subscriptions**. Fill in the `Request URL` with `yourlocaltunnelURL/events`. This will send a post request to this URL. If you don't pass the verification, make sure that your server is running (run `npm start:dev` in your console) or make sure that your tokens are listed correctly. See this [step](https://github.com/codebuddies/greetbot/wiki/_new#grab-your-tokens-for-your-env-file) again for reference.
+3. Move on to **Event Subscriptions**. Fill in the `Request URL` with `yourlocaltunnelURL/events`. This will send a post request to this URL. If you don't pass the verification:
+  + First, make sure that your server is running (run `npm start:dev` in your console) or make sure that your tokens are listed correctly. See this [step](https://github.com/codebuddies/greetbot/wiki/_new#grab-your-tokens-for-your-env-file) again for reference.
+
+  + If you still don't pass verification after checking the steps above, you can try running `npm run start:dev-server` and `npm run start:dev-tunnel` in two separate instances of your terminal.
 
 Subscribe to both **Workspace Events** and **Bot User Events** with `team_join`.
 
