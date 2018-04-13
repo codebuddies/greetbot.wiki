@@ -27,7 +27,7 @@ In order to get all the right tokens, you must create a **Bot User** first. On t
 2. On the left hand menu, navigate down to **OAuth and Permissions** and grab the `Bot User OAuth Access Token`. This starts with `xoxb`. Use this as your `SLACK_TOKEN`.
 
 ### Set up greetbot
-From here, when we refer to your localtunnel URL, we mean the URL generated from localtunnel. If you filled out the `.env` file as noted [above](https://github.com/codebuddies/greetbot/wiki/_new#what-is-the-dev_subdomain-for), it should be `DEV_SUBDOMAIN.localtunnel.me`. You can also see this URL printed in the console after running `npm run dev:start`. 
+From here, when we refer to your localtunnel URL, we mean the URL generated from localtunnel. If you filled out the `.env` file as noted [above](https://github.com/codebuddies/greetbot/wiki/Setup-Greetbot-in-your-Slack-Workspace#what-is-the-dev_subdomain-for), it should be `DEV_SUBDOMAIN.localtunnel.me`. You can also see this URL printed in the console after running `npm run dev:start`. 
 
 1. On the left hand menu, navigate down to **Interactive Components**. Fill in the `Request URL` with `yourlocaltunnelURL/interactive-message`. For example: (`https://angelocordon.localtunnel.me/interactive-message`).
 
@@ -44,7 +44,7 @@ From here, when we refer to your localtunnel URL, we mean the URL generated from
 Click on `Save`.
 
 3. Move on to **Event Subscriptions**. Fill in the `Request URL` with `yourlocaltunnelURL/events`. This will send a post request to this URL. If you don't pass the verification:
-  + First, make sure that your server is running (run `npm start:dev` in your console) or make sure that your tokens are listed correctly. See this [step](https://github.com/codebuddies/greetbot/wiki/_new#grab-your-tokens-for-your-env-file) again for reference.
+  + First, make sure that your server is running (run `npm start:dev` in your console) or make sure that your tokens are listed correctly. See this [step](https://github.com/codebuddies/greetbot/wiki/https://github.com/codebuddies/greetbot/wiki/Setup-Greetbot-in-your-Slack-Workspace#grab-your-tokens-for-your-env-file) again for reference.
 
   + If you still don't pass verification after checking the steps above, you can try running `npm run start:dev-server` and `npm run start:dev-tunnel` in two separate instances of your terminal.
 
