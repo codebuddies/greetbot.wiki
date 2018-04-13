@@ -6,7 +6,7 @@ Resources are located in `/src/app/routes/data/slash/resources/messageAttachment
 ## Resource Template
 Inside the location folder, you will find `genericAttachment.yml`: this is a template file, for adding resources. Copy this into your language/level/ folder, and give it a name: something that matches the resource, so others can tell at a glance what it is and we can avoid duplicates. Only requirement - no spaces please.  
 
-Where noted below, the field supports [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The [Slack-Markdown](https://api.slack.com/docs/message-formatting) page also provides a way to preview markdown, in case you'd like to experiment.
+Where noted below, the field supports [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The [Slack-Markdown](https://api.slack.com/docs/message-formatting) & the [Message Builder](https://api.slack.com/docs/messages/builder) pages also provide ways to preview markdown, in case you'd like to experiment.
 
 
 ### Filling in the fields
@@ -26,7 +26,7 @@ Where noted below, the field supports [Slack-Markdown](https://api.slack.com/doc
 The display templates are located in `/src/app/routes/data/slash/resources/messageBodies/`. Within this folder, you will find the language folder, and three yml files: one for each level, named `{language}b.yml`, `{language}m.yml`, and `{language}a.yml` for beginner, intermediate, and advanced.
 
 ## Display Template Template
-Inside the location folder, you will find `genericBody.yml`: this is a template file, for generating a display template. Copy this to your language folder, and name it with the correct level letter suffix.  These fields all support [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The [Slack-Markdown](https://api.slack.com/docs/message-formatting) page also provides a way to preview markdown, in case you'd like to experiment.
+Inside the location folder, you will find `genericBody.yml`: this is a template file, for generating a display template. Copy this to your language folder, and name it with the correct level letter suffix.  These fields all support [Slack-Markdown](https://api.slack.com/docs/message-formatting).  The [Slack-Markdown](https://api.slack.com/docs/message-formatting) and [Message Builder](https://api.slack.com/docs/messages/builder) pages also provide ways to preview markdown, in case you'd like to experiment.
 
 ### Filling in the fields
 * `name`: For book-keeping reasons only. Can match the file name.
