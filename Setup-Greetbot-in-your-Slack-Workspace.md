@@ -27,7 +27,7 @@ In order to get all the right tokens, you must create a **Bot User** first. On t
 2. On the left hand menu, navigate down to **OAuth and Permissions** and grab the `Bot User OAuth Access Token`. This starts with `xoxb`. Use this as your `SLACK_TOKEN`.
 
 ### Set up greetbot
-From here, when we refer to your localtunnel URL, we mean the URL generated from localtunnel. If you filled out the `.env` file as noted [above](https://github.com/codebuddies/greetbot/wiki/Setup-Greetbot-in-your-Slack-Workspace#what-is-the-dev_subdomain-for), it should be `DEV_SUBDOMAIN.localtunnel.me`. You can also see this URL printed in the console after running `npm run dev:start`. 
+From here, when we refer to your localtunnel URL, we mean the URL generated from localtunnel. If you filled out the `.env` file as noted [above](https://github.com/codebuddies/greetbot/wiki/Setup-Greetbot-in-your-Slack-Workspace#what-is-the-dev_subdomain-for), it should be `DEV_SUBDOMAIN.localtunnel.me`. You can also see this URL printed in the console after running `npm run start:dev`. 
 
 1. On the left hand menu, navigate down to **Interactive Components**. Fill in the `Request URL` with `yourlocaltunnelURL/interactive-message`. For example: (`https://angelocordon.localtunnel.me/interactive-message`).
 
